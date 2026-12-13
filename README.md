@@ -11,7 +11,7 @@ Oracle 10g (XE), Php, Bootstrap4
 
 ## ER diagram
 
-![](https://github.com/maze564/HR-Management-System/blob/master/screenshots/erdplus-diagram.png)
+![](https://github.com/ahmedshahriar/HR-Management-System/blob/master/screenshots/erdplus-diagram.png)
 
 ## Preview
-![](https://github.com/maze564/HR-Management-System/blob/master/screenshots/ScreenShot_20180901013930.png)
+![](https://github.com/ahmedshahriar/HR-Management-System/blob/master/screenshots/ScreenShot_20180901013930.png)
